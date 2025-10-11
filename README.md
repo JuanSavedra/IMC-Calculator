@@ -1,5 +1,4 @@
 # Calculadora de IMC (Android App)
-📝 Sobre o Projeto
 Este é um projeto de estudo desenvolvido com o principal objetivo de aprimorar e aplicar conhecimentos no desenvolvimento de aplicativos móveis para a plataforma Android. A aplicação consiste em uma calculadora de Índice de Massa Corporal (IMC), uma ferramenta simples e eficaz para avaliar o nível de peso de uma pessoa.
 
 # ✨ Funcionalidades
